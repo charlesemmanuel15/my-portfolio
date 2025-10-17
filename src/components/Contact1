@@ -1,0 +1,46 @@
+
+
+import React from 'react';
+import { Container, Form, Button } from 'react-bootstrap';
+import { FaLinkedin, FaGithub, FaEnvelope } from "react-icons/fa";
+
+
+const Contact = () => {
+  return (
+    <section id="contact" className="py-5 bg-light">
+      <Container>
+        <div className="mt-4">
+  <a href="mailto:emmanuelc919@gmail.com" className="text-light me-3">
+    <FaEnvelope size={28} />
+  </a>
+  <a href="https://github.com/your-github-username" className="text-light me-3">
+    <FaGithub size={28} />
+  </a>
+  <a href="https://linkedin.com/in/your-linkedin-profile" className="text-light">
+    <FaLinkedin size={28} />
+  </a>
+</div>
+        <h2 className="text-center mb-4">Get in Touch</h2>
+        <Form className="mx-auto" style={{ maxWidth: '600px' }}>
+          <Form.Group controlId="formName" className="mb-3">
+            <Form.Label>Name</Form.Label>
+            <Form.Control type="text" placeholder="Your Name" />
+          </Form.Group>
+          <Form.Group controlId="formEmail" className="mb-3">
+            <Form.Label>Email</Form.Label>
+            <Form.Control type="email" placeholder="Your Email" />
+          </Form.Group>
+          <Form.Group controlId="formMessage" className="mb-3">
+            <Form.Label>Message</Form.Label>
+            <Form.Control as="textarea" rows={4} placeholder="Your Message" />
+          </Form.Group>
+          <Button variant="primary" type="submit">Send Message</Button>
+        </Form>
+        
+      </Container>
+      
+    </section>
+  );
+};
+
+export default Contact;
